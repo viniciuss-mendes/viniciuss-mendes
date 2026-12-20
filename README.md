@@ -1,37 +1,53 @@
-### Hi there 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/header-dark.svg">
+  <img src="images/header-light.svg" width="100%" alt="Vinicius Silva Mendes, software engineer">
+</picture>
 
-- 🌱 I’m currently learning web development.
-- 📫 How to reach me: viniciusilvamendes123@gmail.com
-- 😄 Pronouns: He/him.
-- ⚡ Fun fact: I love learn new things and applying them to real life situations. 
+I build software end to end: mobile apps, web pages, servers and, when the problem asks for it, the storage engine underneath. I like to know how each layer works, so some of these projects replace the framework or the database with my own code.
 
-###
-<div align="center">
-  <a href="https://github.com/viniciuss-mendes">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=viniciuss-mendes&show_icons=true&theme=dracula&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=viniciuss-mendes&layout=compact&langs_count=7&theme=dracula"/>
-</div>
-<div style="display: inline_block"><br>
-  <img align="center" alt="Vinícius-Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img align="center" alt="Vinícius-React" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg">
-  <img align="center" alt="Vinícius-HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="Vinícius-CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-  <img align="center" alt="Vinícius-Python" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
-  <img align="center" alt="Vinícius-C" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg">
-  <img align="center" alt="Vinícius-C++" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg">
-  <img align="center" alt="Vinícius-java" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original-wordmark.svg">
-  <img align="center" alt="Vinícius-dart" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg">
-  <img align="center" alt="Vinícius-flutter" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg">
-</div>
-  
-  ##
- 
-<div> 
-  <a href="https://instagram.com/viniciuss_mendes" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
- <a href="https://discordapp.com/users/683068629100920916" target="_blank"><img src="https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white" target="_blank"></a> 
-  <a href = "mailto:viniciusilvamendes123@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-  <a href="https://www.linkedin.com/in/vin%C3%ADcius-silva-mendes-aaaa54180" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
- 
-  ![Snake animation](https://github.com/viniciuss-mendes/viniciuss-mendes/blob/output/github-contribution-grid-snake.svg)
- 
-</div>
+[LinkedIn](https://www.linkedin.com/in/vin%C3%ADcius-silva-mendes-aaaa54180) · [Email](mailto:viniciusilvamendes123@gmail.com) · [Português](README.pt-BR.md)
+
+## Selected work
+
+Every picture opens a version that runs in the browser, with nothing to install.
+
+<a href="https://viniciuss-mendes.github.io/Inventory_management/"><img src="images/prateleira.webp" width="100%" alt="Prateleira, shared stock for homes and small businesses: two screens of the app"></a>
+
+**[Prateleira](https://github.com/viniciuss-mendes/Inventory_management)** keeps the pantry of a family or the stock of a shop. Scan a barcode, speak a list or photograph a package, and choose among 35,000 products that are already there. It forecasts what will run out, and security rules decide who sees each space. Flutter, Firebase. [Download for Android](https://github.com/viniciuss-mendes/Inventory_management/releases/latest).
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://viniciuss-mendes.github.io/StackOverFlow/"><img src="images/forum.webp" alt="A forum without a database: a B+ tree after a split"></a>
+      <p><b><a href="https://github.com/viniciuss-mendes/StackOverFlow">StackOverFlow</a></b> is a question-and-answer forum with its own storage engine: transactions, B+ tree, extendible hash and ranked text search. Java, Spring Boot.</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://viniciuss-mendes.github.io/Drawing-algorithms/"><img src="images/drawing.webp" alt="Drawing Algorithms: a Bézier curve becoming pixels"></a>
+      <p><b><a href="https://github.com/viniciuss-mendes/Drawing-algorithms">Drawing Algorithms</a></b> shows Bresenham, Wu, Bézier and others step by step, next to the code that runs. TypeScript, no runtime dependencies.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://viniciuss-mendes.github.io/RPG_Server-and-multithreads/"><img src="images/rpg.webp" alt="RPG Server: four heroes against a boss in pixel art"></a>
+      <p><b><a href="https://github.com/viniciuss-mendes/RPG_Server-and-multithreads">RPG Server</a></b> is a multiplayer game on sockets and virtual threads, with rooms, replays and a load test. Java 25, only the JDK.</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://viniciuss-mendes.github.io/Mamographic-Recognition-Patterns/"><img src="images/mammography.webp" alt="Breast density from texture: four patches of an exam and their classes"></a>
+      <p><b><a href="https://github.com/viniciuss-mendes/Mamographic-Recognition-Patterns">Mammographic density</a></b> is an academic study that answers for whole exams and measures how far each answer can be trusted. Python, scikit-learn.</p>
+    </td>
+  </tr>
+</table>
+
+## How I work
+
+- **Tests and CI in every project**, up to browser tests and, in Prateleira, tests of the database rules.
+- **Limits in writing.** Each README tells what the project does not do, and results come with intervals or with how they were measured.
+- **For everyone who uses it.** Keyboard, contrast and small screens are part of the work, and most projects have light and dark themes.
+
+## Tools
+
+- **Languages:** Java, TypeScript, JavaScript, Python, Dart
+- **Apps and web:** Flutter, HTML, CSS, Vite
+- **Servers and data:** Spring Boot, sockets and virtual threads, Firebase, Firestore
+- **Data science:** scikit-learn, image processing, model evaluation
+- **Delivery:** Git, GitHub Actions, Gradle, GitHub Pages
