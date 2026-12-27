@@ -11,24 +11,20 @@ I like to know how each layer works. That is why I have written a forum with no 
 
 [LinkedIn](https://www.linkedin.com/in/vin%C3%ADcius-silva-mendes-aaaa54180) · [Email](mailto:viniciusilvamendes123@gmail.com) · [Português](README.pt-BR.md)
 
-## What I do
+## What I have built
 
-- **Apps:** Flutter, and native Android in Java.
-- **Web:** TypeScript, JavaScript, HTML and CSS, usable by keyboard and on small screens.
-- **Servers and data:** Java, Spring Boot, sockets and virtual threads, Firebase.
-- **Data science:** Python, scikit-learn, image processing and model evaluation.
+- **[Prateleira](https://github.com/viniciuss-mendes/Inventory_management)**, a pantry and stock app for families and small shops, with 35,000 Brazilian products that can be searched offline. [Open the demo](https://viniciuss-mendes.github.io/Inventory_management/)
+- **[StackOverFlow](https://github.com/viniciuss-mendes/StackOverFlow)**, a Q&A forum on a storage engine I wrote. Its tests cut the power at every write to the disk and check that no data is damaged. [See the engine](https://viniciuss-mendes.github.io/StackOverFlow/)
+- **[RPG Server](https://github.com/viniciuss-mendes/RPG_Server-and-multithreads)**, a multiplayer game using only the JDK. On one laptop, 2,000 players shared 21 system threads, with a median answer of 1.5 ms. [Open the demo](https://viniciuss-mendes.github.io/RPG_Server-and-multithreads/)
+- **[Mammographic density](https://github.com/viniciuss-mendes/Mamographic-Recognition-Patterns)**, an academic study that finds the density class of 80% of the exams, where guessing gives 25%. [Open the demo](https://viniciuss-mendes.github.io/Mamographic-Recognition-Patterns/)
+- **[Drawing Algorithms](https://github.com/viniciuss-mendes/Drawing-algorithms)**, where lines and curves become pixels step by step, next to the code. [Open it](https://viniciuss-mendes.github.io/Drawing-algorithms/)
+- **[Sem Pilha](https://github.com/viniciuss-mendes/sem-pilha)**, the TV remote. [Download for Android](https://github.com/viniciuss-mendes/sem-pilha/releases/latest)
 
-## How I work
+Each README says how the results were measured and what the project does not do.
 
-- **I finish things.** My main projects have a version you can open or install, documentation and automated tests.
-- **I write down the limits.** Each README says what the project does not do, and how its results were measured.
-- **I keep it simple.** A new dependency has to earn its place.
+## What I work with
 
-## Where to start
-
-- [Prateleira](https://github.com/viniciuss-mendes/Inventory_management): pantry and stock control for families and small shops.
-- [StackOverFlow](https://github.com/viniciuss-mendes/StackOverFlow): a Q&A forum on its own storage engine.
-- [RPG Server](https://github.com/viniciuss-mendes/RPG_Server-and-multithreads): a multiplayer game using only the JDK.
-- [Drawing Algorithms](https://github.com/viniciuss-mendes/Drawing-algorithms): how lines and curves become pixels, step by step.
-- [Mammographic density](https://github.com/viniciuss-mendes/Mamographic-Recognition-Patterns): an academic study of breast density from image texture.
-- [Sem Pilha](https://github.com/viniciuss-mendes/sem-pilha): the TV remote, for Android.
+- **Apps:** Flutter, and native Android in Java
+- **Web:** TypeScript, JavaScript, HTML, CSS
+- **Servers and data:** Java, Spring Boot, sockets, virtual threads, Firebase
+- **Data science:** Python, scikit-learn, image processing

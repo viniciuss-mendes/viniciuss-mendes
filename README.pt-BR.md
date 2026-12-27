@@ -11,24 +11,20 @@ Gosto de saber como cada camada funciona. Por isso já escrevi um fórum sem ban
 
 [LinkedIn](https://www.linkedin.com/in/vin%C3%ADcius-silva-mendes-aaaa54180) · [E-mail](mailto:viniciusilvamendes123@gmail.com) · [English](README.md)
 
-## O que eu faço
+## O que eu já construí
 
-- **Aplicativos:** Flutter e Android nativo em Java.
-- **Web:** TypeScript, JavaScript, HTML e CSS, com uso por teclado e em telas pequenas.
-- **Servidores e dados:** Java, Spring Boot, sockets e threads virtuais, Firebase.
-- **Ciência de dados:** Python, scikit-learn, processamento de imagens e avaliação de modelos.
+- **[Prateleira](https://github.com/viniciuss-mendes/Inventory_management)**, aplicativo de despensa e estoque para famílias e pequenos negócios, com 35 mil produtos brasileiros para buscar sem internet. [Abrir a demonstração](https://viniciuss-mendes.github.io/Inventory_management/)
+- **[StackOverFlow](https://github.com/viniciuss-mendes/StackOverFlow)**, fórum de perguntas e respostas sobre um motor de armazenamento que eu escrevi. Os testes cortam a energia em cada gravação no disco e conferem que nenhum dado se corrompe. [Ver o motor](https://viniciuss-mendes.github.io/StackOverFlow/)
+- **[RPG Server](https://github.com/viniciuss-mendes/RPG_Server-and-multithreads)**, jogo multijogador feito só com o JDK. Em um notebook, 2.000 jogadores dividiram 21 threads do sistema, com resposta mediana de 1,5 ms. [Abrir a demonstração](https://viniciuss-mendes.github.io/RPG_Server-and-multithreads/)
+- **[Densidade mamográfica](https://github.com/viniciuss-mendes/Mamographic-Recognition-Patterns)**, estudo acadêmico que acerta a classe de densidade em 80% dos exames; no chute seriam 25%. [Abrir a demonstração](https://viniciuss-mendes.github.io/Mamographic-Recognition-Patterns/)
+- **[Drawing Algorithms](https://github.com/viniciuss-mendes/Drawing-algorithms)**, onde retas e curvas viram pixels passo a passo, ao lado do código. [Abrir](https://viniciuss-mendes.github.io/Drawing-algorithms/)
+- **[Sem Pilha](https://github.com/viniciuss-mendes/sem-pilha)**, o controle de TV. [Baixar para Android](https://github.com/viniciuss-mendes/sem-pilha/releases/latest)
 
-## Como eu trabalho
+Cada README diz como os resultados foram medidos e o que o projeto não faz.
 
-- **Termino o que começo.** Meus principais projetos têm uma versão para abrir ou instalar, documentação e testes automatizados.
-- **Escrevo os limites.** Cada README diz o que o projeto não faz e como os resultados foram medidos.
-- **Mantenho simples.** Uma dependência nova precisa merecer o lugar.
+## Com o que eu trabalho
 
-## Por onde começar
-
-- [Prateleira](https://github.com/viniciuss-mendes/Inventory_management): despensa da família e estoque de pequenos negócios.
-- [StackOverFlow](https://github.com/viniciuss-mendes/StackOverFlow): fórum de perguntas e respostas com motor de armazenamento próprio.
-- [RPG Server](https://github.com/viniciuss-mendes/RPG_Server-and-multithreads): jogo multijogador feito só com o JDK.
-- [Drawing Algorithms](https://github.com/viniciuss-mendes/Drawing-algorithms): como retas e curvas viram pixels, passo a passo.
-- [Densidade mamográfica](https://github.com/viniciuss-mendes/Mamographic-Recognition-Patterns): estudo acadêmico da densidade da mama pela textura da imagem.
-- [Sem Pilha](https://github.com/viniciuss-mendes/sem-pilha): o controle de TV, para Android.
+- **Aplicativos:** Flutter e Android nativo em Java
+- **Web:** TypeScript, JavaScript, HTML, CSS
+- **Servidores e dados:** Java, Spring Boot, sockets, threads virtuais, Firebase
+- **Ciência de dados:** Python, scikit-learn, processamento de imagens
